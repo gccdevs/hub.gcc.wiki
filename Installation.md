@@ -1,0 +1,1 @@
+This page will introduces how to properly set up the project
