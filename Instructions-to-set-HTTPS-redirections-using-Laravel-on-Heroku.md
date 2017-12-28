@@ -1,6 +1,5 @@
-# Instructions to set HTTPS redirections using Laravel on Heroku
-
-After a long time torture and panic, I finally find a way to force HTTPS redirect on Heroku. 
+After a long time torture and panic, I finally find a way to force HTTPS redirect on Heroku.
+ 
 
 ## 1. Create HTTPS redirection middleware, which converts all HTTP requests to HTTPS.
 
