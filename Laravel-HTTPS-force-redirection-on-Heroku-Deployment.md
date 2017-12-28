@@ -49,7 +49,7 @@ Add this HttpsProtocol middleware to `http/kernel.php` so that it runs the middl
     ];
 ```
 
-## 3. (Setup Trusted Proxies](#trusted-proxy)
+## 3. [Setup Trusted Proxies](#trusted-proxy)
 
 It is recommended if you know where your client ID is. 
 
